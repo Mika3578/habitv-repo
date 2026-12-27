@@ -1,0 +1,25 @@
+# Habitv plugin artifact ids (one per line, matches Maven artifactId)
+6play
+adobeHDS
+aria2
+arte
+beinsport
+canalPlus
+clubic
+cmd
+curl
+email
+ffmpeg
+file
+footyroom
+francetv
+globalnews
+lequipe
+mlssoccer
+novo19
+rclone
+RSS
+rtmpDump
+sfr
+tf1plus
+youtube
