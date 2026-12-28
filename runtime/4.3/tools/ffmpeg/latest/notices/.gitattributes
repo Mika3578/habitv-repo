@@ -1,0 +1,5 @@
+COPYING.* -text
+LICENSE.md -text
+x264-COPYING -text
+x265-COPYING -text
+configure.txt text eol=lf
